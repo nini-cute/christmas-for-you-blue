@@ -6,6 +6,8 @@
 
 **原版在线预览**：<https://daidaixiong-1.github.io/christmas-for-you/>（手机可看，电脑横屏效果最完整）
 
+**本改造版在线地址**：<https://nini-cute.github.io/christmas-for-you-blue/>
+
 > 本目录是「冰蓝主题 + 树上不生气券」的本地改造版，直接打开本目录的 `index.html` 即可体验。
 
 ![冰蓝版预览](preview-blue.png)
