@@ -1,34 +1,85 @@
 <!doctype html>
+<!--
+  冰蓝主题 + 树上「不生气券」改造版
+  基于 daidaixiong-1/christmas-for-you 修改：https://github.com/daidaixiong-1/christmas-for-you
+  MIT License · Copyright (c) 2026 daidaixiong-1（完整许可见同目录 LICENSE）
+-->
 <html lang="zh-CN">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<meta name="theme-color" content="#080509">
+<meta name="robots" content="noindex,nofollow">
+<meta name="theme-color" content="#030814">
 <title>Christmas for You · 圣诞树</title>
 <style>
 @font-face{font-family:"Noto Serif SC";font-style:normal;font-weight:500;font-display:swap;src:url(data:font/woff2;base64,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) format("woff2")}
 *{box-sizing:border-box}
-html,body{width:100%;height:100%;background-color:#050407;color-scheme:dark}
-#scene{background-color:#050407}
-body{margin:0;color:#ffedf7;overflow:hidden;font-family:system-ui,sans-serif}canvas{position:fixed;inset:0;width:100%;height:100%}
-#code{position:fixed;left:clamp(16px,4vw,68px);top:clamp(18px,7vh,74px);font:12px/1.85 monospace;color:#a88aa0;margin:0;white-space:pre-wrap}#code span{color:#f0a7cf}
-#card{position:fixed;left:68%;top:35%;opacity:0;transform:translateY(12px);transition:opacity 1.5s,transform 1.5s;text-shadow:0 0 18px #fc8ec182}
+html,body{width:100%;height:100%;background-color:#030814;color-scheme:dark}
+#scene{background-color:#030814}
+body{margin:0;color:#eef8ff;overflow:hidden;font-family:system-ui,sans-serif}canvas{position:fixed;inset:0;width:100%;height:100%}
+#code{position:fixed;left:clamp(16px,4vw,68px);top:clamp(18px,7vh,74px);font:12px/1.85 monospace;color:#8aa6c4;margin:0;white-space:pre-wrap}#code span{color:#8ed0ff}
+#card{position:fixed;left:68%;top:35%;opacity:0;transform:translateY(12px);transition:opacity 1.5s,transform 1.5s;text-shadow:0 0 18px #72c8ff82}
 #card.open{opacity:1;transform:none}
 
 
 
 
-#dedication{display:block;max-width:15em;margin-bottom:12px;color:#ffe6f2;font-family:"Noto Serif SC","Source Han Serif SC","Songti SC","STSong","SimSun",serif;font-size:.92em;font-weight:500;letter-spacing:.18em;overflow-wrap:anywhere}
-#wish{display:block;color:#ffe6f2;font-family:"Noto Serif SC","Source Han Serif SC","Songti SC","STSong","SimSun",serif;font-weight:500;letter-spacing:.12em;line-height:2;text-shadow:0 0 12px rgba(255,153,205,.28)}
+#dedication{display:block;max-width:15em;margin-bottom:12px;color:#e9f5ff;font-family:"Noto Serif SC","Source Han Serif SC","Songti SC","STSong","SimSun",serif;font-size:.92em;font-weight:500;letter-spacing:.18em;overflow-wrap:anywhere}
+#wish{display:block;color:#e9f5ff;font-family:"Noto Serif SC","Source Han Serif SC","Songti SC","STSong","SimSun",serif;font-weight:500;letter-spacing:.12em;line-height:2;text-shadow:0 0 12px rgba(119,203,255,.28)}
 #wish .highlight{color:inherit;font-size:1.06em}
 #dedication[hidden]{display:none}
 #card:not(.open){visibility:hidden}
 h1{font:italic clamp(26px,4.1vw,68px)/1.12 "Snell Roundhand","Segoe Script",Georgia,serif;margin:0 0 18px;letter-spacing:-.04em}#card p{opacity:0;transform:translateY(7px);transition:opacity 1.45s .45s,transform 1.45s .45s}
 #card.open p{opacity:1;transform:none}
 p{font-size:clamp(14px,1.15vw,19px);line-height:1.9;margin:0;letter-spacing:.06em}
-#controls{position:fixed;right:clamp(16px,4vw,68px);bottom:max(18px,env(safe-area-inset-bottom));display:flex;gap:10px}button{padding:9px 14px;background:#251321;color:#ffe1f2;border:1px solid #754a65;border-radius:99px;font:inherit;font-size:14px;cursor:pointer}button:focus-visible{outline:2px solid #ffe1f2;outline-offset:3px}
+#controls{position:fixed;right:clamp(16px,4vw,68px);bottom:max(18px,env(safe-area-inset-bottom));display:flex;gap:10px}button{padding:9px 14px;background:#0d2238;color:#e2f4ff;border:1px solid #3f6a91;border-radius:99px;font:inherit;font-size:14px;cursor:pointer}button:focus-visible{outline:2px solid #e2f4ff;outline-offset:3px}
 @media(max-width:720px){#code{font-size:10px;line-height:1.5}#card{left:0;right:0;top:66%;text-align:center}h1{margin-bottom:7px}p{line-height:1.45}#dedication{margin-inline:auto}#controls{left:0;right:0;justify-content:center}}
 @media(prefers-reduced-motion:reduce){#card,#card p{transition:none}}
+/* --- 冰蓝主题 · 树上挂券 --- */
+#couponHang{--anchor-x:0px;--anchor-y:0px;--tag-w:116px;--thread-h:57px;--tag-top:44px;position:fixed;inset:0;z-index:8;pointer-events:none;opacity:0;visibility:hidden;transition:opacity .9s ease,visibility .9s ease}
+#couponHang.show{opacity:1;visibility:visible}
+.coupon-swing{position:absolute;left:var(--anchor-x);top:var(--anchor-y);transform-origin:0 0;animation:couponSway 5.2s ease-in-out infinite alternate;will-change:transform}
+.coupon-swing:hover,.coupon-swing:focus-within{animation-play-state:paused}
+.coupon-swing::before{content:"";position:absolute;left:-3px;top:-3px;width:6px;height:6px;border-radius:50%;background:#e8f8ff;box-shadow:0 0 10px 3px #7fd1ff,0 0 24px #2b9dff}
+.coupon-thread{position:absolute;left:-.75px;top:0;width:1.5px;height:var(--thread-h);border-radius:2px;background:linear-gradient(#e6f6ff,#61bbff);box-shadow:0 0 8px #56b6ff;opacity:.92}
+#couponTag{position:absolute;left:calc(var(--tag-w) / -2);top:var(--tag-top);width:var(--tag-w);padding:22px 8px 12px;border:1px solid rgba(223,244,255,.92);border-radius:12px 12px 14px 14px;background:radial-gradient(circle at 50% 0,rgba(255,255,255,.9) 0,transparent 42%),linear-gradient(150deg,rgba(235,249,255,.98) 0%,rgba(150,212,255,.96) 56%,rgba(83,172,246,.97) 100%);color:#082d4c;font-family:"Noto Serif SC","Source Han Serif SC","Songti SC",serif;line-height:1.25;text-align:center;cursor:pointer;pointer-events:auto;box-shadow:0 16px 42px rgba(0,65,130,.45),0 0 28px rgba(80,175,255,.33),inset 0 1px 0 rgba(255,255,255,.9);transition:transform .25s ease,box-shadow .25s ease,filter .25s ease;appearance:none}
+#couponHang:not(.show) #couponTag{pointer-events:none}
+#couponTag::before{content:"";position:absolute;left:50%;top:8px;width:9px;height:9px;margin-left:-4.5px;border-radius:50%;background:#0b2b45;box-shadow:0 0 0 1.5px rgba(255,255,255,.9),0 0 14px rgba(134,214,255,.9),inset 0 1px 1px #001423}
+#couponTag:hover{transform:translateY(-2px) scale(1.025);filter:brightness(1.05);box-shadow:0 20px 48px rgba(0,65,130,.52),0 0 40px rgba(120,208,255,.55),inset 0 1px 0 rgba(255,255,255,.95)}
+#couponTag:active{transform:translateY(0) scale(.985)}
+.tag-spark{position:absolute;right:10px;top:22px;font-size:13px;line-height:1;color:#1a73b8;opacity:.85}
+.tag-kicker{display:block;font:600 8px/1.3 ui-monospace,SFMono-Regular,Menlo,monospace;letter-spacing:.14em;color:#2a6e9e;margin-bottom:4px}
+.tag-title{display:block;font-size:18px;font-weight:700;letter-spacing:.1em;color:#083756;text-shadow:0 1px 0 rgba(255,255,255,.6)}
+.tag-hint{display:block;margin:6px 6px 0;padding-top:5px;border-top:1px dashed rgba(11,76,121,.38);font-size:10px;letter-spacing:.1em;color:#155887}
+@keyframes couponSway{from{transform:rotate(-2.1deg)}to{transform:rotate(2.1deg)}}
+#couponModal{position:fixed;inset:0;z-index:100;display:flex;overflow-y:auto;overscroll-behavior:contain;padding:24px 20px;background:rgba(1,8,22,.76);-webkit-backdrop-filter:blur(10px);backdrop-filter:blur(10px);opacity:0;transition:opacity .3s ease}
+#couponModal[hidden]{display:none}
+#couponModal.open{opacity:1}
+.coupon-dialog{position:relative;width:min(420px,100%);margin:auto;outline:none;transform:translateY(18px) scale(.95);transition:transform .4s cubic-bezier(.2,.85,.25,1)}
+#couponModal.open .coupon-dialog{transform:none}
+.coupon-paper{position:relative;overflow:hidden;border-radius:24px;padding:30px 28px 22px;color:#102f49;text-align:center;background:radial-gradient(circle at 86% 0,rgba(255,255,255,.95) 0,transparent 36%),radial-gradient(circle at 0 100%,rgba(255,255,255,.5) 0,transparent 40%),linear-gradient(155deg,#eefaff 0%,#c8e8ff 48%,#9fd5ff 100%);border:1px solid rgba(255,255,255,.88);box-shadow:0 40px 110px rgba(0,39,89,.65),0 0 70px rgba(74,165,255,.28),inset 0 1px 0 #fff}
+.coupon-paper::before{content:"";position:absolute;inset:9px;border:1px solid rgba(15,79,128,.16);border-radius:17px;pointer-events:none}
+.coupon-overline{margin:0;font:600 9px/1.5 ui-monospace,SFMono-Regular,Menlo,monospace;letter-spacing:.22em;color:#3c7da9;text-transform:uppercase}
+.coupon-icon{display:inline-block;margin-top:5px;font-size:22px;line-height:1;color:#1469a9;text-shadow:0 0 16px rgba(68,164,255,.8)}
+.coupon-paper h2{margin:4px 0 5px;font:700 clamp(40px,10vw,56px)/1.15 "Noto Serif SC","Source Han Serif SC","Songti SC",serif;letter-spacing:.1em;color:#08365a;text-shadow:0 1px 0 rgba(255,255,255,.85)}
+.coupon-sub{margin:0;font-size:clamp(13px,3.3vw,15px);line-height:1.8;letter-spacing:.05em;color:#1b4768}
+.coupon-sub strong{display:inline-block;padding:0 .1em;font-size:1.6em;font-weight:700;letter-spacing:.1em;color:#045d9f;line-height:1.25;text-shadow:0 1px 0 rgba(255,255,255,.65)}
+.coupon-cut{display:flex;align-items:center;gap:8px;margin:14px 0 12px;color:#2d6f9e;font-size:15px;line-height:1}
+.coupon-cut::before,.coupon-cut::after{content:"";flex:1;border-top:2px dashed rgba(21,85,132,.32)}
+.coupon-terms{display:grid;grid-template-columns:1fr 1fr;gap:9px;margin:0 0 12px}
+.coupon-terms div{padding:9px 6px 8px;border-radius:13px;background:rgba(255,255,255,.3);border:1px solid rgba(255,255,255,.55);box-shadow:inset 0 1px 0 rgba(255,255,255,.55)}
+.coupon-terms span{display:block;margin-bottom:2px;font-size:9px;letter-spacing:.22em;color:#477594}
+.coupon-terms strong{display:block;font-size:15px;font-weight:600;letter-spacing:.05em;color:#0c3b5f}
+.coupon-note{margin:0;font-size:clamp(12px,3vw,13px);line-height:1.85;letter-spacing:.04em;color:#215172}
+.coupon-meta{display:flex;justify-content:space-between;gap:8px;margin:14px 2px 0;font:9px/1.5 ui-monospace,SFMono-Regular,Menlo,monospace;letter-spacing:.12em;color:#3f7394}
+.coupon-stamp{position:absolute;right:20px;top:20px;display:grid;place-items:center;width:52px;height:52px;border:1.5px solid rgba(10,83,137,.5);border-radius:50%;font:700 11px/1.3 "Noto Serif SC",serif;letter-spacing:.08em;color:rgba(8,81,134,.66);transform:rotate(13deg);opacity:.85}
+.coupon-accept{display:block;margin:16px auto 0;padding:11px 28px;border:1px solid rgba(190,228,255,.6);border-radius:99px;background:rgba(12,43,75,.92);color:#e2f5ff;font-family:inherit;font-size:14px;font-weight:500;letter-spacing:.12em;line-height:1.2;cursor:pointer;box-shadow:0 10px 28px rgba(0,27,61,.5),0 0 24px rgba(79,168,255,.25)}
+.coupon-accept:hover{background:#19517f}
+.coupon-close{position:absolute;top:-12px;right:-10px;display:grid;place-items:center;width:38px;height:38px;padding:0;border:1px solid rgba(195,231,255,.45);border-radius:50%;background:rgba(8,29,53,.92);color:#dff4ff;font-size:22px;line-height:1;cursor:pointer;box-shadow:0 8px 24px rgba(0,0,0,.35)}
+.coupon-close:hover{background:#17466c}
+.coupon-tip{margin:10px 0 0;text-align:center;font-size:11px;letter-spacing:.08em;color:rgba(214,238,255,.58)}
+@media(max-width:720px){#couponHang{--tag-w:104px;--thread-h:49px;--tag-top:36px}.coupon-paper{padding:26px 20px 20px}.coupon-paper h2{font-size:clamp(38px,12vw,50px)}.coupon-overline{font-size:8px}.coupon-icon{font-size:19px}.coupon-stamp{right:14px;top:16px;width:46px;height:46px;font-size:10px}.coupon-close{top:-10px;right:-6px;width:34px;height:34px;font-size:20px}.coupon-terms strong{font-size:14px}}
+@media(prefers-reduced-motion:reduce){.coupon-swing{animation:none}#couponHang,#couponTag,#couponModal,.coupon-dialog,.coupon-accept,.coupon-close{transition:none}}
 </style>
 </head>
 <body>
@@ -37,9 +88,41 @@ p{font-size:clamp(14px,1.15vw,19px);line-height:1.9;margin:0;letter-spacing:.06e
 <span id="lines"></span></pre>
 <section id="card" aria-label="圣诞祝福">
 <h1>Merry Christmas</h1>
-<p><strong id="dedication">TO：特别的你</strong><span id="wish"><span class="highlight">这棵圣诞树，只为你亮起！</span><br>愿这个冬天，平安喜乐，所愿皆成真！</span></p>
+<p><strong id="dedication">TO：於罗鹏</strong></p>
 
 </section>
+<div id="couponHang" aria-hidden="true" inert>
+  <div class="coupon-swing">
+    <span class="coupon-thread" aria-hidden="true"></span>
+    <button id="couponTag" type="button" tabindex="-1" aria-label="打开不生气券" aria-haspopup="dialog" aria-expanded="false">
+      <span class="tag-spark" aria-hidden="true">✦</span>
+      <span class="tag-kicker">FOR YOU</span>
+      <span class="tag-title">不生气券</span>
+      <span class="tag-hint">点开领取</span>
+    </button>
+  </div>
+</div>
+<div id="couponModal" hidden>
+  <div id="couponDialog" class="coupon-dialog" role="dialog" aria-modal="true" aria-labelledby="couponTitle" tabindex="-1">
+    <div class="coupon-paper">
+      <span class="coupon-stamp" aria-hidden="true">永久<br>有效</span>
+      <p class="coupon-overline">Christmas Coupon</p>
+      <span class="coupon-icon" aria-hidden="true">✦</span>
+      <h2 id="couponTitle">不生气券</h2>
+      <p class="coupon-sub">凭此券，可以兑换一次<br><strong>不生气</strong></p>
+      <div class="coupon-cut" aria-hidden="true"><span>✂</span></div>
+      <div class="coupon-terms">
+        <div><span>面额</span><strong>一次不生气</strong></div>
+        <div><span>有效期</span><strong>永久有效</strong></div>
+      </div>
+      <p class="coupon-note">使用方式：亮出此券，就可以不生气一次。<br>所有的不开心，都换成一个认真的抱抱。<br>本券永久有效，可无限续期，概不退还。</p>
+      <p class="coupon-meta"><span>NO. 1225</span><span>签发人：nini</span></p>
+    </div>
+    <button id="couponAccept" class="coupon-accept" type="button">收下啦</button>
+    <button id="couponClose" class="coupon-close" type="button" aria-label="关闭不生气券">×</button>
+    <p class="coupon-tip">点击空白处或按 Esc 关闭</p>
+  </div>
+</div>
 <div id="controls"><button id="play" type="button">暂停</button><button id="replay" type="button">重播</button></div>
 <script>
 'use strict';
@@ -48,7 +131,14 @@ const ctx = canvas.getContext('2d', {alpha:false});
 const card = document.querySelector('#card');
 const lines = document.querySelector('#lines');
 const play = document.querySelector('#play');
+const couponHang = document.querySelector('#couponHang');
+const couponTag = document.querySelector('#couponTag');
+const couponModal = document.querySelector('#couponModal');
+const couponDialog = document.querySelector('#couponDialog');
+const couponAccept = document.querySelector('#couponAccept');
+const couponClose = document.querySelector('#couponClose');
 let pausedAt = null;
+let couponShown = false, couponReturnFocus = null, couponTimer = 0;
 const reducedMotion = matchMedia('(prefers-reduced-motion: reduce)');
 const TAU = Math.PI * 2;
 const finish = 13;
@@ -63,12 +153,13 @@ function random() {
 const code = [
   '',
   '# Christmas Eve',
-  'tree = Christmas("pink")',
+  'tree = Christmas("blue")',
   '',
   'light = gift.open()',
   'await light.travel()',
   'await tree.grow()',
   'await tree.wrap(lights)',
+  'tree.hang("不生气券")',
   'tree.top = heart()',
   'wish("Merry Christmas")'
 ];
@@ -101,20 +192,20 @@ const snow = Array.from({length: 110}, () => ({
 const stars = Array.from({length: 160}, () => ({
   x: random(), y: random(), phase: random() * TAU, size: .25 + random() * .75
 }));
-const palette = ['#f9b5db','#ffdaec','#f684c7','#fff0f9'];
+const palette = ['#9ad5ff','#d7efff','#53b4ff','#f2faff'];
 function makeSparkle() {
   const sprite = document.createElement('canvas');
   sprite.width = sprite.height = 64;
   const brush = sprite.getContext('2d');
   const halo = brush.createRadialGradient(32, 32, 0, 32, 32, 32);
-  halo.addColorStop(0, '#fff8ff');
-  halo.addColorStop(.08, '#ffdbf3');
-  halo.addColorStop(.2, '#ff97d77d');
-  halo.addColorStop(.48, '#f0439e29');
-  halo.addColorStop(1, '#f0439e00');
+  halo.addColorStop(0, '#f7fcff');
+  halo.addColorStop(.08, '#d3ecff');
+  halo.addColorStop(.2, '#78caff7d');
+  halo.addColorStop(.48, '#1f87ff29');
+  halo.addColorStop(1, '#1f87ff00');
   brush.fillStyle = halo;
   brush.fillRect(0, 0, 64, 64);
-  brush.fillStyle = '#fff3fcce';
+  brush.fillStyle = '#f1faffce';
   brush.beginPath();
   for (const [x, y] of [[32,8],[34,30],[51,32],[34,34],[32,56],[30,34],[13,32],[30,30]]) {
     brush.lineTo(x, y);
@@ -140,13 +231,20 @@ function resize() {
   baseY = height * (mobile ? .64 : .88);
   treeHeight = Math.min(height * (mobile ? .46 : .68), width * (mobile ? .97 : .44));
   radius = treeHeight * .36;
+  layoutCoupon();
+}
+function layoutCoupon() {
+  const attach = width <= 720 ? .60 : .52;
+  const edge = radius * treeRadius(attach) * .94;
+  couponHang.style.setProperty('--anchor-x', (centerX - edge).toFixed(1) + 'px');
+  couponHang.style.setProperty('--anchor-y', (baseY - treeHeight * attach).toFixed(1) + 'px');
 }
 function glow(x, y, size, strength) {
   if (strength <= 0) return;
   const gradient = ctx.createRadialGradient(x, y, 0, x, y, size);
-  gradient.addColorStop(0, 'rgba(255,178,223,' + strength + ')');
-  gradient.addColorStop(.24, 'rgba(236,101,183,' + strength * .43 + ')');
-  gradient.addColorStop(1, 'rgba(236,101,183,0)');
+  gradient.addColorStop(0, 'rgba(133,212,255,' + strength + ')');
+  gradient.addColorStop(.24, 'rgba(37,132,255,' + strength * .43 + ')');
+  gradient.addColorStop(1, 'rgba(37,132,255,0)');
   ctx.fillStyle = gradient;
   ctx.fillRect(x - size, y - size, size * 2, size * 2);
 }
@@ -246,13 +344,13 @@ function drawTree(t) {
   ctx.scale(1, .24);
   glow(0, 0, radius * 2.05, growth * .5 + groundPulse * .37);
   const wave = clamp((t - 3.45) / 2);
-  ctx.strokeStyle = 'rgba(255,167,222,' + groundPulse * .75 + ')';
+  ctx.strokeStyle = 'rgba(142,214,255,' + groundPulse * .75 + ')';
   ctx.lineWidth = 1.5;
   ctx.beginPath();
   ctx.arc(0, 0, radius * (.2 + wave * 1.7), 0, TAU);
   ctx.stroke();
   for (let ring = 1; ring <= 4; ring++) {
-    ctx.strokeStyle = 'rgba(245,112,188,' + growth * (.15 - ring * .023) + ')';
+    ctx.strokeStyle = 'rgba(60,152,255,' + growth * (.15 - ring * .023) + ')';
     ctx.beginPath();
     ctx.arc(0, 0, radius * (1 + ring * .14), 0, TAU);
     ctx.stroke();
@@ -280,8 +378,8 @@ function drawTree(t) {
   if (ribbon > 0) {
     for (const side of ['back', 'front']) {
       const layers = side === 'front'
-        ? [[11,'#ff56b91b'],[5,'#ffa5da54'],[1.55,'#ffe4f5d8']]
-        : [[1.3,'#d964b049']];
+        ? [[11,'#1693ff1b'],[5,'#7ccbff54'],[1.55,'#e5f6ffd8']]
+        : [[1.3,'#3891d949']];
       for (const [lineWidth, stroke] of layers) {
         ctx.beginPath();
         let hasPoint = false;
@@ -339,11 +437,11 @@ function drawTree(t) {
     ctx.scale(scale, scale);
     ctx.globalAlpha = heart;
     const heartGradient = ctx.createLinearGradient(0, -11, 4, 10);
-    heartGradient.addColorStop(0, '#fff1fc');
-    heartGradient.addColorStop(.4, '#ffacd9');
-    heartGradient.addColorStop(1, '#fa64ae');
+    heartGradient.addColorStop(0, '#f2fbff');
+    heartGradient.addColorStop(.4, '#9bd8ff');
+    heartGradient.addColorStop(1, '#3fa9ff');
     ctx.fillStyle = heartGradient;
-    ctx.shadowColor = '#ff8ac8';
+    ctx.shadowColor = '#69c3ff';
     ctx.shadowBlur = 14;
     ctx.beginPath();
     ctx.moveTo(0, 9);
@@ -359,12 +457,12 @@ function render(now) {
   const t = reducedMotion.matches ? finish : (now - started) / 1000;
   ctx.globalCompositeOperation = 'source-over';
   ctx.globalAlpha = 1;
-  ctx.fillStyle = '#050407';
+  ctx.fillStyle = '#030814';
   ctx.fillRect(0, 0, width, height);
   for (const star of stars) {
     const y = (star.y * height + (reducedMotion.matches ? 0 : t * 3)) % height;
     ctx.globalAlpha = .15 + .12 * Math.sin(star.phase + t);
-    ctx.fillStyle = '#f8b9df';
+    ctx.fillStyle = '#b8e2ff';
     ctx.fillRect(star.x * width, y, star.size, star.size);
   }
   ctx.globalAlpha = 1;
@@ -380,6 +478,16 @@ function render(now) {
     lastLine = count;
   }
   card.classList.toggle('open', t >= 10.25);
+  const couponVisible = t >= 10.25;
+  if (couponVisible !== couponShown) {
+    couponShown = couponVisible;
+    couponHang.classList.toggle('show', couponVisible);
+    couponHang.toggleAttribute('inert', !couponVisible);
+    couponHang.setAttribute('aria-hidden', String(!couponVisible));
+    couponTag.tabIndex = couponVisible ? 0 : -1;
+    couponTag.setAttribute('aria-expanded', 'false');
+    if (!couponVisible) closeCoupon(true);
+  }
   play.hidden = reducedMotion.matches;
   if (!reducedMotion.matches && pausedAt === null) frame = requestAnimationFrame(render);
 }
@@ -403,6 +511,53 @@ play.addEventListener('click', () => {
     play.textContent = '暂停';
     render(now);
   }
+});
+function openCoupon() {
+  if (!couponShown || couponModal.classList.contains('open')) return;
+  clearTimeout(couponTimer);
+  couponReturnFocus = document.activeElement;
+  couponModal.hidden = false;
+  void couponModal.offsetWidth;
+  couponModal.classList.add('open');
+  couponTag.setAttribute('aria-expanded', 'true');
+  document.addEventListener('keydown', onCouponKeydown);
+  couponDialog.focus({preventScroll: true});
+}
+function closeCoupon(immediate) {
+  if (couponModal.hidden) return;
+  document.removeEventListener('keydown', onCouponKeydown);
+  couponModal.classList.remove('open');
+  couponTag.setAttribute('aria-expanded', 'false');
+  clearTimeout(couponTimer);
+  if (immediate) couponModal.hidden = true;
+  else couponTimer = setTimeout(() => { couponModal.hidden = true; }, 320);
+  const target = couponReturnFocus && couponShown ? couponReturnFocus : null;
+  couponReturnFocus = null;
+  if (target && document.contains(target) && typeof target.focus === 'function') target.focus({preventScroll: true});
+}
+function onCouponKeydown(event) {
+  if (event.key === 'Escape') {
+    event.preventDefault();
+    closeCoupon();
+    return;
+  }
+  if (event.key !== 'Tab') return;
+  const items = [couponAccept, couponClose];
+  if (event.shiftKey) {
+    if (document.activeElement === items[0] || document.activeElement === couponDialog) {
+      event.preventDefault();
+      items[items.length - 1].focus();
+    }
+  } else if (document.activeElement === items[items.length - 1]) {
+    event.preventDefault();
+    items[0].focus();
+  }
+}
+couponTag.addEventListener('click', openCoupon);
+couponAccept.addEventListener('click', () => closeCoupon());
+couponClose.addEventListener('click', () => closeCoupon());
+couponModal.addEventListener('click', event => {
+  if (event.target === couponModal) closeCoupon();
 });
 addEventListener('resize', () => {
   resize();
